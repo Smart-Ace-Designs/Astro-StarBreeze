@@ -13,10 +13,10 @@
   },
   "dependencies": {
     "@starwind-ui/astro": "^1.6.0",
-    "@tabler/icons": "^3.56.0",
+    "@tabler/icons": "^3.57.0",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "tailwind-merge": "^3.7.3",
     "tailwind-variants": "^4.1.0",
     "tailwindcss": "^4.3.5",
